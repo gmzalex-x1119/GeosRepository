@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Skills illustration</title>
+  <desc id="desc">Cloud, data, software, and teamwork symbols</desc>
+  <rect width="700" height="520" fill="#dce9df"/>
+  <circle cx="350" cy="260" r="168" fill="#f7f4ed" stroke="#111" stroke-width="4"/>
+  <path d="M270 280h160c30 0 54-24 54-54s-24-54-54-54c-12 0-24 4-33 11-15-31-47-53-84-53-52 0-94 42-94 94 0 31 15 58 38 75Z" fill="#a9c9bf" stroke="#111" stroke-width="4"/>
+  <rect x="238" y="304" width="224" height="12" rx="6" fill="#111"/>
+  <rect x="258" y="328" width="184" height="12" rx="6" fill="#111"/>
+  <rect x="278" y="352" width="144" height="12" rx="6" fill="#111"/>
+  <circle cx="110" cy="112" r="48" fill="#eee2cf" stroke="#111" stroke-width="4"/>
+  <circle cx="590" cy="408" r="48" fill="#eee2cf" stroke="#111" stroke-width="4"/>
+  <path d="M92 112h36M110 94v36M572 408h36M590 390v36" stroke="#111" stroke-width="4"/>
+  <text x="350" y="488" fill="#111" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">CLOUD / DATA / TEAM</text>
+</svg>

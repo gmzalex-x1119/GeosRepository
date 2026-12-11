@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Innovation technology academy illustration</title>
+  <desc id="desc">A laptop and technology symbols representing education</desc>
+  <rect width="700" height="520" fill="#eee2cf"/>
+  <rect x="128" y="112" width="444" height="288" rx="12" fill="#f7f4ed" stroke="#111" stroke-width="4"/>
+  <rect x="162" y="146" width="376" height="220" rx="4" fill="#dce8e5" stroke="#111" stroke-width="4"/>
+  <path d="M96 400h508l-38 54H134Z" fill="#111"/>
+  <circle cx="350" cy="256" r="62" fill="#f7f4ed" stroke="#111" stroke-width="4"/>
+  <path d="M350 194v124M288 256h124" stroke="#111" stroke-width="5"/>
+  <path d="M350 194c34 34 34 90 0 124M350 194c-34 34-34 90 0 124" fill="none" stroke="#111" stroke-width="4"/>
+  <circle cx="208" cy="208" r="18" fill="#111"/><circle cx="492" cy="208" r="18" fill="#111"/>
+  <text x="350" y="455" fill="#111" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">INNOVATION / 2023—2027</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Student profile illustration</title>
+  <desc id="desc">A confident student surrounded by simple geometric shapes</desc>
+  <rect width="700" height="520" fill="#dde8e4"/>
+  <circle cx="350" cy="248" r="146" fill="#f7f4ed" stroke="#111" stroke-width="4"/>
+  <circle cx="350" cy="202" r="76" fill="#d6aa87" stroke="#111" stroke-width="4"/>
+  <path d="M274 202c8-78 144-92 156 1-42-25-110-29-156-1Z" fill="#242321" stroke="#111" stroke-width="4"/>
+  <path d="M258 446c8-96 54-144 92-144s84 48 92 144Z" fill="#111" stroke="#111" stroke-width="4"/>
+  <path d="M316 238c16 12 52 12 68 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="324" cy="206" r="5" fill="#111"/><circle cx="376" cy="206" r="5" fill="#111"/>
+  <path d="M560 84h80v80M600 124h40M60 390h76v76M98 428H60" fill="none" stroke="#111" stroke-width="4"/>
+  <text x="350" y="488" fill="#111" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">GEOVANNI</text>
+</svg>
